@@ -47,3 +47,10 @@ Add GitHub repository link here after pushing.
 ```bash
 npm install
 npm run dev
+## Live Demo
+
+https://popx-react-assignment-sage.vercel.app
+
+## GitHub Repository
+
+https://github.com/Sree050805/popx-react-assignment
