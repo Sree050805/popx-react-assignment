@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-frame {
+  width: 375px;
+  height: 667px;
+  background: #f7f8f9;
+  border: 1px solid #d8d8d8;
+  overflow: hidden;
+  position: relative;
+}
+
+.screen {
+  height: 100%;
+  padding: 36px 20px;
+  background: #f7f8f9;
+}
+
+.landing-screen {
+  display: flex;
+  align-items: flex-end;
+}
+
+.landing-content {
+  width: 100%;
+  margin-bottom: 42px;
+}
+
+h1,
+.page-title {
+  font-size: 28px;
+  line-height: 34px;
+  color: #1d2226;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.landing-content p,
+.subtitle {
+  color: #8c8c8c;
+  font-size: 18px;
+  line-height: 26px;
+  margin-bottom: 24px;
+  max-width: 270px;
+}
+
+.primary-btn,
+.secondary-btn,
+.disabled-btn {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #6c25ff;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.secondary-btn {
+  background: #cebafb;
+  color: #1d2226;
+}
+
+.disabled-btn {
+  background: #cbcbcb;
+  color: #ffffff;
+  margin-top: 8px;
+  cursor: not-allowed;
+}
+
+.form {
+  margin-top: 24px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background: #f7f8f9;
+  padding: 0 5px;
+  color: #6c25ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.input-group label span,
+.radio-section span {
+  color: #dd4a4a;
+}
+
+.input-group input {
+  width: 100%;
+  height: 45px;
+  border: 1px solid #cbcbcb;
+  border-radius: 6px;
+  background: transparent;
+  padding: 0 14px;
+  font-size: 14px;
+  outline: none;
+  color: #1d2226;
+}
+
+.input-group input::placeholder {
+  color: #919191;
+}
+
+.login-screen {
+  padding-top: 42px;
+}
+
+.signup-screen {
+  padding-top: 28px;
+}
+
+.signup-form {
+  height: calc(100% - 70px);
+  display: flex;
+  flex-direction: column;
+}
+
+.radio-section {
+  margin-top: 2px;
+  font-size: 14px;
+  color: #1d2226;
+}
+
+.radio-section p {
+  margin-bottom: 12px;
+}
+
+.radio-section label {
+  margin-right: 24px;
+  font-size: 14px;
+}
+
+.radio-section input {
+  accent-color: #6c25ff;
+  margin-right: 6px;
+}
+
+.signup-btn {
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+.error-text {
+  color: #dd4a4a;
+  font-size: 13px;
+  margin-top: -6px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.bottom-link {
+  text-align: center;
+  font-size: 14px;
+  color: #1d2226;
+  margin-top: 16px;
+}
+
+.bottom-link a {
+  color: #6c25ff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.profile-screen {
+  height: 100%;
+  background: #f7f8f9;
+}
+
+.profile-header {
+  height: 68px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 18px;
+  padding-right: 18px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #1d2226;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.mini-logout {
+  border: none;
+  background: transparent;
+  color: #6c25ff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-card {
+  padding: 28px 20px;
+  border-bottom: 1px dashed #cbcbcb;
+}
+
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.avatar-wrapper {
+  position: relative;
+}
+
+.avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-icon {
+  width: 24px;
+  height: 24px;
+  background: #6c25ff;
+  border-radius: 50%;
+  position: absolute;
+  right: -2px;
+  bottom: 4px;
+  color: #ffffff;
+  font-size: 11px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-top h3 {
+  font-size: 16px;
+  color: #1d2226;
+  margin-bottom: 4px;
+}
+
+.profile-top p {
+  font-size: 15px;
+  color: #1d2226;
+}
+
+.profile-text {
+  font-size: 14px;
+  line-height: 22px;
+  color: #1d2226;
+  text-transform: capitalize;
+}
+
+@media (max-width: 480px) {
+  .page-wrapper {
+    align-items: stretch;
+  }
+
+  .mobile-frame {
+    width: 100%;
+    height: 100vh;
+    border: none;
+  }
+}
